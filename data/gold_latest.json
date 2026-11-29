@@ -1,10 +1,10 @@
 {
   "as_of": "2026-11-27",
-  "world_gold_usd": 3639.6,
-  "world_gold_vnd": 113322460.0,
+  "world_gold_usd": 3668.5,
+  "world_gold_vnd": 114222289.0,
   "sjc_sell": 135500000.0,
-  "gap": 22177540.0,
-  "pct_gap": 0.1957029524420843,
+  "gap": 21277711.0,
+  "pct_gap": 0.18628335315535482,
   "usd_vnd": 25825.0,
   "fx_vcb": null,
   "fx_tudo": null,
@@ -42,5 +42,5 @@
       "sell": 136000000.0
     }
   ],
-  "brands_as_of": "2026-11-28"
+  "brands_as_of": "2026-11-29"
 }
