@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-11-27",
-  "world_gold_usd": 3668.5,
-  "world_gold_vnd": 114222289.0,
-  "sjc_sell": 135500000.0,
-  "gap": 21277711.0,
-  "pct_gap": 0.18628335315535482,
-  "usd_vnd": 25825.0,
+  "as_of": "2026-12-01",
+  "world_gold_usd": 3627.7,
+  "world_gold_vnd": 113105023.0,
+  "sjc_sell": 134900000.0,
+  "gap": 21794977.0,
+  "pct_gap": 0.19269680887647228,
+  "usd_vnd": 25860.0,
   "fx_vcb": null,
   "fx_tudo": null,
   "fx_sbv": null,
@@ -13,34 +13,34 @@
   "brands": [
     {
       "company": "SJC",
-      "buy": 131000000.0,
-      "sell": 136000000.0
-    },
-    {
-      "company": "DOJI",
-      "buy": 131000000.0,
-      "sell": 136000000.0
-    },
-    {
-      "company": "PNJ",
-      "buy": 131000000.0,
-      "sell": 136000000.0
-    },
-    {
-      "company": "BTMC",
-      "buy": 129500000.0,
-      "sell": 136000000.0
-    },
-    {
-      "company": "BTMH",
-      "buy": 129500000.0,
+      "buy": 130000000.0,
       "sell": 134500000.0
     },
     {
+      "company": "DOJI",
+      "buy": 130000000.0,
+      "sell": 134500000.0
+    },
+    {
+      "company": "PNJ",
+      "buy": 130000000.0,
+      "sell": 134500000.0
+    },
+    {
+      "company": "BTMC",
+      "buy": 129200000.0,
+      "sell": 134500000.0
+    },
+    {
+      "company": "BTMH",
+      "buy": 129200000.0,
+      "sell": 134200000.0
+    },
+    {
       "company": "PHUQUY",
-      "buy": 130200000.0,
-      "sell": 136000000.0
+      "buy": 129000000.0,
+      "sell": 134500000.0
     }
   ],
-  "brands_as_of": "2026-11-30"
+  "brands_as_of": "2026-12-02"
 }
