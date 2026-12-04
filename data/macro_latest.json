@@ -57,15 +57,15 @@
   },
   "exports_yoy": {
     "value": 66.1448,
-    "prev": 51.4253,
+    "prev": 51.4607,
     "period": "2026-11",
     "period_label": "T11/2026",
     "label": "Xuất khẩu (YoY)",
     "fmt": "pct"
   },
   "imports_yoy": {
-    "value": 60.0,
-    "prev": 43.0902,
+    "value": 59.9835,
+    "prev": 43.0652,
     "period": "2026-11",
     "period_label": "T11/2026",
     "label": "Nhập khẩu (YoY)",
@@ -73,7 +73,7 @@
   },
   "trade_balance": {
     "value": 4234.628,
-    "prev": 7306.7373,
+    "prev": 7331.8817,
     "period": "2026-11",
     "period_label": "T11/2026",
     "label": "Cán cân thương mại",
