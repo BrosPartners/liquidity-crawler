@@ -997,3 +997,16 @@ date,bank_code,bank_name,term,rate,product,method,currency,source_url,crawled_at
 2026-12-02,CTG,VietinBank,18M,5.4,quay,cuoi_ky,VND,https://www.vietinbank.vn/ca-nhan/cong-cu-tien-ich/lai-suat-khcn,2026-12-02T07:25:09
 2026-12-02,CTG,VietinBank,24M,5.5,quay,cuoi_ky,VND,https://www.vietinbank.vn/ca-nhan/cong-cu-tien-ich/lai-suat-khcn,2026-12-02T07:25:09
 2026-12-02,CTG,VietinBank,36M,5.5,quay,cuoi_ky,VND,https://www.vietinbank.vn/ca-nhan/cong-cu-tien-ich/lai-suat-khcn,2026-12-02T07:25:09
+2026-12-06,BID,BIDV,KKH,0.1,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
+2026-12-06,BID,BIDV,1M,2.1,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
+2026-12-06,BID,BIDV,2M,2.1,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
+2026-12-06,BID,BIDV,3M,2.4,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
+2026-12-06,BID,BIDV,5M,2.4,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
+2026-12-06,BID,BIDV,6M,3.0,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
+2026-12-06,BID,BIDV,9M,3.0,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
+2026-12-06,BID,BIDV,12M,5.4,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
+2026-12-06,BID,BIDV,13M,5.4,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
+2026-12-06,BID,BIDV,15M,5.4,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
+2026-12-06,BID,BIDV,18M,5.4,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
+2026-12-06,BID,BIDV,24M,5.5,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
+2026-12-06,BID,BIDV,36M,5.5,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-06T18:24:14
