@@ -1,11 +1,11 @@
 {
   "as_of": "2026-12-04",
   "world_gold_usd": 3783.3,
-  "world_gold_vnd": 119904039.0,
+  "world_gold_vnd": 118927911.0,
   "sjc_sell": 137500000.0,
-  "gap": 17595961.0,
-  "pct_gap": 0.1467503609282086,
-  "usd_vnd": 26287.0,
+  "gap": 18572089.0,
+  "pct_gap": 0.15616257650401344,
+  "usd_vnd": 26073.0,
   "fx_vcb": null,
   "fx_tudo": null,
   "fx_sbv": null,
@@ -33,14 +33,14 @@
     },
     {
       "company": "BTMH",
-      "buy": 132700000.0,
+      "buy": 133700000.0,
       "sell": 137700000.0
     },
     {
       "company": "PHUQUY",
-      "buy": 132500000.0,
+      "buy": 133000000.0,
       "sell": 138000000.0
     }
   ],
-  "brands_as_of": "2026-12-05"
+  "brands_as_of": "2026-12-07"
 }
