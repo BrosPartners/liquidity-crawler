@@ -1031,3 +1031,14 @@ date,bank_code,bank_name,term,rate,product,method,currency,source_url,crawled_at
 2026-12-08,HDB,HDBank,18M,5.5,quay,cuoi_ky,VND,https://cdn.hdbank.com.vn/hdbank-file/document/20261004BIEULAISUATTIENGUIKHACHHANGCANHANKHCN_1795773737647.pdf,2026-12-08T21:40:11
 2026-12-08,HDB,HDBank,24M,4.9,quay,cuoi_ky,VND,https://cdn.hdbank.com.vn/hdbank-file/document/20261004BIEULAISUATTIENGUIKHACHHANGCANHANKHCN_1795773737647.pdf,2026-12-08T21:40:11
 2026-12-08,HDB,HDBank,36M,4.9,quay,cuoi_ky,VND,https://cdn.hdbank.com.vn/hdbank-file/document/20261004BIEULAISUATTIENGUIKHACHHANGCANHANKHCN_1795773737647.pdf,2026-12-08T21:40:11
+2026-12-11,VIB,VIB,6M,5.2,online,cuoi_ky,VND,https://www.vib.com.vn/vn/tiet-kiem,2026-12-11T02:58:59
+2026-12-11,VIB,VIB,7M,5.2,online,cuoi_ky,VND,https://www.vib.com.vn/vn/tiet-kiem,2026-12-11T02:58:59
+2026-12-11,VIB,VIB,8M,5.2,online,cuoi_ky,VND,https://www.vib.com.vn/vn/tiet-kiem,2026-12-11T02:58:59
+2026-12-11,VIB,VIB,9M,5.3,online,cuoi_ky,VND,https://www.vib.com.vn/vn/tiet-kiem,2026-12-11T02:58:59
+2026-12-11,VIB,VIB,10M,5.3,online,cuoi_ky,VND,https://www.vib.com.vn/vn/tiet-kiem,2026-12-11T02:58:59
+2026-12-11,VIB,VIB,11M,5.3,online,cuoi_ky,VND,https://www.vib.com.vn/vn/tiet-kiem,2026-12-11T02:58:59
+2026-12-11,VIB,VIB,12M,6.5,online,cuoi_ky,VND,https://www.vib.com.vn/vn/tiet-kiem,2026-12-11T02:58:59
+2026-12-11,VIB,VIB,15M,5.4,online,cuoi_ky,VND,https://www.vib.com.vn/vn/tiet-kiem,2026-12-11T02:58:59
+2026-12-11,VIB,VIB,18M,5.4,online,cuoi_ky,VND,https://www.vib.com.vn/vn/tiet-kiem,2026-12-11T02:58:59
+2026-12-11,VIB,VIB,24M,5.5,online,cuoi_ky,VND,https://www.vib.com.vn/vn/tiet-kiem,2026-12-11T02:58:59
+2026-12-11,VIB,VIB,36M,5.5,online,cuoi_ky,VND,https://www.vib.com.vn/vn/tiet-kiem,2026-12-11T02:58:59
