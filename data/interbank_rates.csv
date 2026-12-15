@@ -4397,3 +4397,9 @@ date,series_key,value
 2026-12-09,interbank_3m,8.0
 2026-12-09,interbank_6m,8.51
 2026-12-09,interbank_on,4.52
+2026-12-11,interbank_1m,7.76
+2026-12-11,interbank_1w,5.12
+2026-12-11,interbank_2w,5.37
+2026-12-11,interbank_3m,7.81
+2026-12-11,interbank_6m,8.48
+2026-12-11,interbank_on,5.11
