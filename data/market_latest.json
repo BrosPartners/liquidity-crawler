@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:38:32",
+  "generated_at": "2026-12-16T19:45:40",
   "count": 20,
   "series": [
     {
@@ -11,7 +11,7 @@
       "category": "lien_nh",
       "as_of": "14/12/2026",
       "source_url": "https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66",
-      "crawled_at": "2026-12-16T04:38:31"
+      "crawled_at": "2026-12-16T19:45:38"
     },
     {
       "date": "2026-12-16",
@@ -22,7 +22,7 @@
       "category": "lien_nh",
       "as_of": "14/12/2026",
       "source_url": "https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66",
-      "crawled_at": "2026-12-16T04:38:31"
+      "crawled_at": "2026-12-16T19:45:38"
     },
     {
       "date": "2026-12-16",
@@ -33,7 +33,7 @@
       "category": "lien_nh",
       "as_of": "14/12/2026",
       "source_url": "https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66",
-      "crawled_at": "2026-12-16T04:38:31"
+      "crawled_at": "2026-12-16T19:45:38"
     },
     {
       "date": "2026-12-16",
@@ -44,7 +44,7 @@
       "category": "lien_nh",
       "as_of": "14/12/2026",
       "source_url": "https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66",
-      "crawled_at": "2026-12-16T04:38:31"
+      "crawled_at": "2026-12-16T19:45:38"
     },
     {
       "date": "2026-12-16",
@@ -55,7 +55,7 @@
       "category": "lien_nh",
       "as_of": "14/12/2026",
       "source_url": "https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66",
-      "crawled_at": "2026-12-16T04:38:31"
+      "crawled_at": "2026-12-16T19:45:38"
     },
     {
       "date": "2026-12-16",
@@ -66,7 +66,7 @@
       "category": "lien_nh",
       "as_of": "14/12/2026",
       "source_url": "https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66",
-      "crawled_at": "2026-12-16T04:38:31"
+      "crawled_at": "2026-12-16T19:45:38"
     },
     {
       "date": "2026-12-16",
@@ -77,7 +77,7 @@
       "category": "dieu_hanh",
       "as_of": "Ngày 03/02/2025",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
@@ -86,9 +86,9 @@
       "value": 4.5,
       "unit": "%/năm",
       "category": "dieu_hanh",
-      "as_of": "Ngày 15/12/2026",
+      "as_of": "Ngày 16/12/2026",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
@@ -99,7 +99,7 @@
       "category": "dieu_hanh",
       "as_of": "Ngày 03/02/2025",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
@@ -110,7 +110,7 @@
       "category": "dieu_hanh",
       "as_of": "Ngày 16/07/2025",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
@@ -121,7 +121,7 @@
       "category": "huy_dong",
       "as_of": "Ngày 16/12/2026",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
@@ -132,7 +132,7 @@
       "category": "huy_dong",
       "as_of": "Ngày 16/12/2026",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
@@ -143,18 +143,18 @@
       "category": "huy_dong",
       "as_of": "Ngày 16/12/2026",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
       "series_key": "fx_bank_sell",
       "label": "Tỷ giá USD NHTM bán ra",
-      "value": 26240.0,
+      "value": 26260.0,
       "unit": "VND/USD",
       "category": "ty_gia",
       "as_of": "Ngày 16/12/2026",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
@@ -165,7 +165,7 @@
       "category": "ty_gia",
       "as_of": "Ngày 16/12/2026",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
@@ -176,7 +176,7 @@
       "category": "ty_gia",
       "as_of": "Ngày 16/12/2026",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
@@ -187,7 +187,7 @@
       "category": "tang_truong",
       "as_of": "Tháng 09/2026",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
@@ -198,7 +198,7 @@
       "category": "tang_truong",
       "as_of": "Tháng 09/2026",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
@@ -209,7 +209,7 @@
       "category": "tang_truong",
       "as_of": "Tháng 09/2026",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     },
     {
       "date": "2026-12-16",
@@ -220,7 +220,7 @@
       "category": "khac",
       "as_of": "Tháng 08/2026",
       "source_url": "https://data.vietnambiz.vn/currency-interest-rate",
-      "crawled_at": "2026-12-16T04:38:29"
+      "crawled_at": "2026-12-16T19:45:36"
     }
   ]
 }
