@@ -3033,3 +3033,23 @@ date,series_key,label,value,unit,category,as_of,source_url,crawled_at
 2026-12-18,interbank_1m,Lãi suất liên ngân hàng 1 tháng,7.62,%/năm,lien_nh,16/12/2026,https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66,2026-12-18T16:02:11
 2026-12-18,interbank_3m,Lãi suất liên ngân hàng 3 tháng,8.24,%/năm,lien_nh,16/12/2026,https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66,2026-12-18T16:02:11
 2026-12-18,interbank_6m,Lãi suất liên ngân hàng 6 tháng,8.62,%/năm,lien_nh,16/12/2026,https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66,2026-12-18T16:02:11
+2026-12-19,m2_yoy,Tăng trưởng cung tiền M2 (YoY),5.4486,%,tang_truong,Tháng 09/2026,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,deposit_yoy,Tăng trưởng huy động (YoY),11.7838,%,tang_truong,Tháng 09/2026,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,credit_yoy,Tăng trưởng tín dụng (YoY),16.8072,%,tang_truong,Tháng 09/2026,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,fx_central,Tỷ giá trung tâm,25725.0,VND/USD,ty_gia,Ngày 18/12/2026,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,fx_bank_sell,Tỷ giá USD NHTM bán ra,26250.0,VND/USD,ty_gia,Ngày 18/12/2026,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,fx_free_sell,Tỷ giá USD tự do bán ra,26290.0,VND/USD,ty_gia,Ngày 18/12/2026,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,fx_reserves,Dự trữ ngoại hối (Triệu USD),82652.64,Triệu USD,khac,Tháng 08/2026,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,omo_rate,Lãi suất OMO,4.5,%/năm,dieu_hanh,Ngày 18/12/2026,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,tin_phieu_rate,Lãi suất tín phiếu,3.4,%/năm,dieu_hanh,Ngày 16/07/2025,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,discount_rate,Lãi suất chiết khấu,3.0,%/năm,dieu_hanh,Ngày 03/02/2025,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,refi_rate,Lãi suất tái cấp vốn,4.5,%/năm,dieu_hanh,Ngày 03/02/2025,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,dep_1_3m,Lãi suất huy động 1-3 tháng nhóm NHTM lớn,4.1375,%/năm,huy_dong,Ngày 18/12/2026,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,dep_6_9m,Lãi suất huy động 6-9 tháng nhóm NHTM lớn,4.9875,%/năm,huy_dong,Ngày 18/12/2026,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,dep_12m,Lãi suất huy động 12 tháng nhóm NHTM lớn,5.6375,%/năm,huy_dong,Ngày 18/12/2026,https://data.vietnambiz.vn/currency-interest-rate,2026-12-19T15:17:35
+2026-12-19,interbank_on,Lãi suất liên ngân hàng qua đêm (ON),3.43,%/năm,lien_nh,16/12/2026,https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66,2026-12-19T15:17:37
+2026-12-19,interbank_1w,Lãi suất liên ngân hàng 1 tuần,4.16,%/năm,lien_nh,16/12/2026,https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66,2026-12-19T15:17:37
+2026-12-19,interbank_2w,Lãi suất liên ngân hàng 2 tuần,6.04,%/năm,lien_nh,16/12/2026,https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66,2026-12-19T15:17:37
+2026-12-19,interbank_1m,Lãi suất liên ngân hàng 1 tháng,7.62,%/năm,lien_nh,16/12/2026,https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66,2026-12-19T15:17:37
+2026-12-19,interbank_3m,Lãi suất liên ngân hàng 3 tháng,8.24,%/năm,lien_nh,16/12/2026,https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66,2026-12-19T15:17:37
+2026-12-19,interbank_6m,Lãi suất liên ngân hàng 6 tháng,8.62,%/năm,lien_nh,16/12/2026,https://finance.vietstock.vn/vi-mo/du-lieu/lai-suat-lien-ngan-hang-vnibor-66,2026-12-19T15:17:37
