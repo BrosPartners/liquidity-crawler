@@ -5,7 +5,7 @@
   "sjc_sell": 136000000.0,
   "gap": 20199095.0,
   "pct_gap": 0.1744295089921793,
-  "usd_vnd": 26062.0,
+  "usd_vnd": 26115.0,
   "fx_vcb": null,
   "fx_tudo": null,
   "fx_sbv": null,
@@ -42,5 +42,5 @@
       "sell": 135500000.0
     }
   ],
-  "brands_as_of": "2026-12-19"
+  "brands_as_of": "2026-12-20"
 }
