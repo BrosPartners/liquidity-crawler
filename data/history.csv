@@ -1092,3 +1092,16 @@ date,bank_code,bank_name,term,rate,product,method,currency,source_url,crawled_at
 2026-12-18,HDB,HDBank,18M,5.0,quay,cuoi_ky,VND,https://cdn.hdbank.com.vn/hdbank-file/document/20261216BIEULAISUATTIENGUIKHACHHANGCANHANKHCNWEBSITE_1797334403276.pdf,2026-12-18T16:01:10
 2026-12-18,HDB,HDBank,24M,4.4,quay,cuoi_ky,VND,https://cdn.hdbank.com.vn/hdbank-file/document/20261216BIEULAISUATTIENGUIKHACHHANGCANHANKHCNWEBSITE_1797334403276.pdf,2026-12-18T16:01:10
 2026-12-18,HDB,HDBank,36M,4.4,quay,cuoi_ky,VND,https://cdn.hdbank.com.vn/hdbank-file/document/20261216BIEULAISUATTIENGUIKHACHHANGCANHANKHCNWEBSITE_1797334403276.pdf,2026-12-18T16:01:10
+2026-12-28,BID,BIDV,KKH,0.1,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
+2026-12-28,BID,BIDV,1M,2.1,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
+2026-12-28,BID,BIDV,2M,2.1,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
+2026-12-28,BID,BIDV,3M,2.4,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
+2026-12-28,BID,BIDV,5M,2.4,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
+2026-12-28,BID,BIDV,6M,3.0,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
+2026-12-28,BID,BIDV,9M,3.0,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
+2026-12-28,BID,BIDV,12M,5.4,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
+2026-12-28,BID,BIDV,13M,5.4,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
+2026-12-28,BID,BIDV,15M,5.4,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
+2026-12-28,BID,BIDV,18M,5.4,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
+2026-12-28,BID,BIDV,24M,5.5,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
+2026-12-28,BID,BIDV,36M,5.5,quay,cuoi_ky,VND,https://bidv.com.vn/vn/tra-cuu-lai-suat/,2026-12-28T20:29:10
