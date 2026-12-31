@@ -527,7 +527,97 @@
     /* Tách rời các chart trong tab Giá vàng (thắng inline margin:0) */
     [data-pane="vang"] .ts-panel { margin-bottom: 16px !important; }
   </style>
-</head>
+<style>
+:root{--bg:#F7F8FA;--surface:#F1F3F6;--border:#E6E8EC;--text:#16181D;--muted:#68707D;--navy:#17365D;--goldbg:#FDF4E1;font-family:"Segoe UI",system-ui,sans-serif}
+h1,h2,h3{font-family:inherit}
+.header{border:0;background:var(--bg);padding:20px 28px 4px}
+.header .brand-logo{display:none}
+.header h1{border:0;padding:0;font-size:22px}
+.header .badge{color:var(--navy);border-radius:99px}
+.tabs{background:var(--bg);padding:0 28px;scrollbar-width:none}
+.tab-btn{font-weight:500;padding:10px}
+.tab-btn.active{color:var(--navy)}
+.controls{border:0;padding:14px 28px 0}
+.control-label{text-transform:none;letter-spacing:0;font-size:12px}
+.term-chips,.toggle{background:#fff;border:1px solid var(--border);border-radius:9px;padding:2px;gap:2px}
+.chip,.toggle button{border:0!important;border-radius:7px;padding:3px 12px;font-size:13px}
+.chip.active,.toggle button.active{background:var(--goldbg);color:var(--navy);box-shadow:inset 0 0 0 1px #EBCF93;font-weight:600}
+.rng-btn{border-radius:7px}
+.summary,.table-panel,.chart-panel,.ts-panel,.mkt-grid{border-radius:12px;box-shadow:0 1px 2px #1018280a}
+.summary,.ts-panel,.mkt-wrap{margin:14px 28px 0}
+.stat-value{color:var(--navy);font-size:24px}
+.stat-label,.panel-title,thead th,.mkt-section-title{text-transform:none;letter-spacing:0}
+.panel-title{font-size:14px;border:0}
+.stat-label,thead th,.mkt-section-title{font-size:12px}
+.dl-btn,.lg-toggle-btn{border-radius:8px;background:#fff}
+/* tab lãi suất huy động: bảng kèm thanh so sánh thay cho bảng + biểu đồ cột đặt cạnh nhau */
+.main{grid-template-columns:1fr;margin:14px 28px 0}
+.main .chart-panel{display:none}
+.rate-cell{flex-direction:row-reverse;justify-content:flex-end;align-items:center;gap:14px}
+.rate-bar-wrap{width:min(38vw,460px);height:12px;border-radius:3px;background:none}
+.rate-bar{background:#B9C9E0!important;border-radius:3px}
+.rate-value{min-width:56px}
+.bank-dot{display:none}
+tbody tr:hover{background:var(--goldbg)}
+@media(max-width:700px){
+ .header,.tabs{padding-left:12px;padding-right:12px}.controls{padding:10px 12px 0}
+ .main,.summary,.ts-panel,.mkt-wrap{margin-left:12px;margin-right:12px}
+ .bank-name{display:none}td{padding-left:6px;padding-right:6px}
+}
+</style><style>
+/* bảng lãi suất: số đứng trước, thanh so sánh chiếm phần còn lại */
+.main table{table-layout:fixed}
+.main thead th:nth-child(1),.main td:nth-child(1){width:52px}
+.main thead th:nth-child(2),.main td:nth-child(2){width:270px;text-align:left}
+.main thead th:nth-child(3),.main td:nth-child(3){width:auto;text-align:left}
+.main td{height:44px;padding-top:6px;padding-bottom:6px;vertical-align:middle}
+.rate-cell{flex-direction:row;justify-content:flex-start;gap:12px;white-space:nowrap}
+.rate-cell>*{flex:0 0 auto}
+.rate-value{width:62px;text-align:right}
+.rate-cell>:nth-child(2):not(.rate-bar-wrap){width:58px;text-align:left}
+.rate-cell>.rate-bar-wrap{flex:1 1 auto;width:auto;min-width:0;order:3}
+.bank-cell{white-space:nowrap}
+/* một lề trái/phải chung cho mọi thứ */
+.rng-bar{margin:14px 28px 0;padding-left:0;padding-right:0}
+.mkt-wrap .rng-bar{margin-left:0;margin-right:0}
+.mkt-wrap .summary,.mkt-wrap .ts-panel{margin-left:0;margin-right:0}
+.ts-head{padding:0 16px 0 0;min-height:44px}
+.ts-legend{padding:8px 16px;margin:0;align-items:center}
+.lg-toggle-btn{margin-left:0}
+.chart-hint{white-space:normal!important;position:static!important;text-align:right;padding:2px 16px 8px}
+/* hàng ô số: không chừa mảng xám, không tràn mép */
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:0;background:#fff}
+.mkt-grid{grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:0;background:#fff}
+.stat,.mkt-card{box-shadow:1px 0 0 var(--border),0 1px 0 var(--border);min-width:0}
+/* dòng số mới nhất ở đầu biểu đồ */
+.moi-nhat{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:8px 20px;padding:4px 16px 10px;font-variant-numeric:tabular-nums}
+.moi-nhat:empty{display:none}
+.moi-nhat small,.stat .thay-doi{color:var(--muted);font-size:12px}
+.moi-nhat b{display:block;font-size:20px;color:var(--navy);line-height:1.3}
+.tang{color:#047857}.giam{color:#B42318}
+#summaryRow{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(min-width:701px) and (max-width:1100px){
+ .main thead th:nth-child(1),.main td:nth-child(1){width:40px}
+ .main thead th:nth-child(2),.main td:nth-child(2){width:170px}
+ .main .bank-name{display:none}
+ .main td,.main thead th{padding-left:10px;padding-right:10px}
+}
+@media(max-width:700px){#summaryRow{grid-template-columns:1fr 1fr}}
+@media(min-width:1300px){
+ .tabpane.active:has(>.ts-panel~.ts-panel),.mkt-wrap:has(>.ts-panel~.ts-panel){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:14px;align-items:stretch}
+ .tabpane.active:has(>.ts-panel~.ts-panel)>*,.mkt-wrap:has(>.ts-panel~.ts-panel)>*{grid-column:1/-1}
+ .tabpane.active:has(>.ts-panel~.ts-panel)>.ts-panel{grid-column:auto;margin:14px 0 0}
+ .tabpane.active:has(>.ts-panel~.ts-panel)>.ts-panel:nth-of-type(odd){margin-left:28px}
+ .mkt-wrap:has(>.ts-panel~.ts-panel)>.ts-panel{grid-column:auto}
+}
+@media(max-width:700px){
+ .main thead th:nth-child(1),.main td:nth-child(1){width:30px}
+ .main thead th:nth-child(2),.main td:nth-child(2){width:120px}
+ .src-link{font-size:0;padding:1px 5px;margin-left:0}.src-link::after{content:"↗";font-size:11px}
+ .rate-cell{gap:6px}.rate-cell>:nth-child(2):not(.rate-bar-wrap){width:48px;white-space:normal;font-size:11px}
+ .rng-bar{margin-left:12px;margin-right:12px}
+}
+</style></head>
 <body>
 
 <div class="header">
@@ -4511,7 +4601,7 @@ const __EMBED_DIAMOND__ = "date,series_key,value\n2015-01-01,d_round_0_5,109.25\
     ctx.scale(dpr, dpr);
     ctx.clearRect(0, 0, w, h);
 
-    const PAD = { t: 16, r: 44, b: 32, l: 12 };
+    const PAD = { t: 16, r: 58, b: 32, l: 12 };
     const cw = w - PAD.l - PAD.r, ch = h - PAD.t - PAD.b;
 
     const all = series.flatMap(s => s.vals).filter(v => v != null);
@@ -5140,7 +5230,7 @@ const __EMBED_DIAMOND__ = "date,series_key,value\n2015-01-01,d_round_0_5,109.25\
     canvas.width = w * dpr; canvas.height = h * dpr;
     canvas.style.width = w + "px"; canvas.style.height = h + "px";
     ctx.scale(dpr, dpr); ctx.clearRect(0, 0, w, h);
-    const PAD = { t: 16, r: 52, b: 32, l: 44 };
+    const PAD = { t: 16, r: 58, b: 32, l: 44 };
     const cw = w - PAD.l - PAD.r, ch = h - PAD.t - PAD.b;
     const lineSeries = series.filter(s => !s.bar);
     const barSeries = series.find(s => s.bar);
@@ -5472,7 +5562,7 @@ const __EMBED_DIAMOND__ = "date,series_key,value\n2015-01-01,d_round_0_5,109.25\
     canvas.width = w*dpr; canvas.height = h*dpr;
     canvas.style.width = w+"px"; canvas.style.height = h+"px";
     ctx.scale(dpr, dpr); ctx.clearRect(0,0,w,h);
-    const PAD = { t:16, r:44, b:32, l:12 };
+    const PAD = { t:16, r:58, b:32, l:12 };
     const cw = w-PAD.l-PAD.r, ch = h-PAD.t-PAD.b;
     const all = series.flatMap(s => s.vals).filter(v => v != null);
     if (!all.length) return;
@@ -5878,5 +5968,62 @@ const __EMBED_DIAMOND__ = "date,series_key,value\n2015-01-01,d_round_0_5,109.25\
   // Re-render charts on resize
   window.addEventListener("resize", () => { render(); renderMktChart(); renderInterbankChart(); renderGoldCharts(); renderFxChart(); renderBondChart(); renderVnindexChart(); renderOmoChart(); renderMacroCharts(); });
 </script>
-</body>
+<script>
+(function(){
+  const dmy = iso => iso.split("-").reverse().join("/");
+  const lui = (iso, thang) => { const d = new Date(iso + "T00:00:00Z"); d.setUTCMonth(d.getUTCMonth() - thang); return d.toISOString().slice(0, 10); };
+  const cuoi = (vals, toi) => { for (let i = toi; i >= 0; i--) if (vals[i] != null) return i; return -1; };
+  function doc(st, se) {
+    const i = cuoi(se.vals, se.vals.length - 1); if (i < 0) return null;
+    const fmt = st.fmt || (v => v.toFixed(2) + "%"), v = se.vals[i], ngay = st.dates[i], so = fmt(v);
+    const pct = String(so).includes("%");
+    const doi = (thang, ten) => {
+      const moc = lui(ngay, thang); let j = i; while (j >= 0 && st.dates[j] > moc) j--;
+      j = j < 0 ? -1 : cuoi(se.vals, j); if (j < 0) return "";
+      const cu = se.vals[j]; if (!pct && !cu) return "";
+      // số chênh lệch có thể âm hoặc đổi dấu: chia cho trị tuyệt đối
+      const d = pct ? v - cu : (v - cu) / Math.abs(cu) * 100;
+      const chu = Math.abs(d) < 0.005 ? "không đổi" : (d > 0 ? "▲ " : "▼ ") + Math.abs(d).toFixed(pct ? 2 : 1) + (pct ? " điểm %" : "%");
+      return `<span class="${Math.abs(d) < 0.005 ? "" : d > 0 ? "tang" : "giam"}">${chu}</span> so ${ten}`;
+    };
+    return { ten: seriesLabel(se), so, ngay: dmy(ngay), doi: [doi(1, "1 tháng"), doi(12, "1 năm")].filter(Boolean).join(" · "), v, i };
+  }
+  function cacSo(st) {
+    let ds = st.series.filter(se => !(st.hidden && st.hidden.has(seriesLabel(se))));
+    if (ds.length <= 6) return ds.map(se => doc(st, se)).filter(Boolean);
+    // nhiều đường (từng ngân hàng): chỉ nêu cao nhất và thấp nhất ở ngày mới nhất
+    const n = st.dates.length - 1, con = ds.map(se => doc(st, se)).filter(x => x && x.i === n).sort((a, b) => b.v - a.v);
+    if (!con.length) return [];
+    return [["Cao nhất", con[0]], ["Thấp nhất", con[con.length - 1]]].map(([t, x]) => ({ ...x, ten: t + " · " + x.ten }));
+  }
+  const the = x => `<div><small>${x.ten} · ${x.ngay}</small><b>${x.so}</b><small>${x.doi}</small></div>`;
+  function dauBieuDo(id) {
+    const st = CHART_STATE[id], cv = document.getElementById(id), khung = cv && cv.closest(".ts-panel,.chart-panel");
+    if (!st || !st.dates || !khung || ["tsAvgChart", "tsVnindexChart", "bondChart"].includes(id)) return;  // đã có ở hàng ô số đầu tab
+    let o = khung.querySelector(":scope>.moi-nhat");
+    if (!o) { o = document.createElement("div"); o.className = "moi-nhat"; const h = khung.querySelector(":scope>.ts-head,:scope>.panel-title"); h ? h.after(o) : khung.prepend(o); }
+    const html = cacSo(st).map(the).join("");
+    if (o.innerHTML !== html) o.innerHTML = html;
+  }
+  // hàng ô số đầu tab cho hai tab chưa có: diễn biến lãi suất và trái phiếu
+  function dauTab() {
+    for (const [pane, ids] of [["dienbien", ["tsAvgChart", "tsVnindexChart"]], ["bond", ["bondChart"]]]) {
+      const p = document.querySelector(`.tabpane[data-pane="${pane}"]`);
+      if (!p) continue;
+      const so = ids.filter(i => CHART_STATE[i] && CHART_STATE[i].dates).flatMap(i => cacSo(CHART_STATE[i]));
+      if (!so.length) continue;
+      let o = p.querySelector(":scope>.summary.tu-them");
+      if (!o) { o = document.createElement("div"); o.className = "summary tu-them"; p.prepend(o); }
+      const html = so.map(x => `<div class="stat"><div class="stat-label">${x.ten} · ${x.ngay}</div><div class="stat-value">${x.so}</div><div class="thay-doi">${x.doi}</div></div>`).join("");
+      if (o.innerHTML !== html) o.innerHTML = html;
+    }
+  }
+  const goc = window.redrawChart;
+  window.redrawChart = function (id) { goc(id); dauBieuDo(id); dauTab(); };
+  const meta = document.querySelector(".header");
+  const doiNgay = () => { const w = document.createTreeWalker(meta, NodeFilter.SHOW_TEXT); let t; while ((t = w.nextNode())) { const m = t.nodeValue.replace(/(\d{4})-(\d{2})-(\d{2})/g, "$3/$2/$1"); if (m !== t.nodeValue) t.nodeValue = m; } };
+  new MutationObserver(doiNgay).observe(meta, { childList: true, subtree: true, characterData: true }); doiNgay();
+  Object.keys(CHART_STATE).forEach(id => window.redrawChart(id));
+})();
+</script></body>
 </html>
